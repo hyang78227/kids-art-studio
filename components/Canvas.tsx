@@ -6,7 +6,7 @@ import { type Point } from '@/lib/canvasUtils'
 
 type CanvasProps = {
   canvasRef: React.RefObject<HTMLCanvasElement | null>
-  activeTool: 'brush' | 'eraser' | 'stamp'
+  activeTool: 'brush' | 'eraser' | 'stamp' | 'rainbow'
   isDrawing: boolean
   onStartStroke: (point: Point) => void
   onContinueStroke: (point: Point) => void

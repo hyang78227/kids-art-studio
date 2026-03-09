@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <ellipse cx="200" cy="120" rx="38" ry="70" fill="none" stroke="black" stroke-width="5"/>
+  <ellipse cx="200" cy="280" rx="38" ry="70" fill="none" stroke="black" stroke-width="5"/>
+  <ellipse cx="120" cy="200" rx="70" ry="38" fill="none" stroke="black" stroke-width="5"/>
+  <ellipse cx="280" cy="200" rx="70" ry="38" fill="none" stroke="black" stroke-width="5"/>
+  <ellipse cx="200" cy="200" rx="38" ry="70" fill="none" stroke="black" stroke-width="5" transform="rotate(45 200 200)"/>
+  <ellipse cx="200" cy="200" rx="38" ry="70" fill="none" stroke="black" stroke-width="5" transform="rotate(-45 200 200)"/>
+  <circle cx="200" cy="200" r="48" fill="white" stroke="black" stroke-width="5"/>
+  <circle cx="185" cy="193" r="7" fill="black"/>
+  <circle cx="215" cy="193" r="7" fill="black"/>
+  <path d="M 183 215 Q 200 230 217 215" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="320" x2="200" y2="390" stroke="black" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 200 360 Q 155 345 148 315 Q 178 338 200 360" stroke="black" stroke-width="4" fill="none"/>
+  <path d="M 200 365 Q 245 350 252 320 Q 222 343 200 365" stroke="black" stroke-width="4" fill="none"/>
+</svg>
